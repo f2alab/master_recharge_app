@@ -1,2 +1,2 @@
-# master_recharge_app
+# Master Recharge
 Dépôt de téléchargement de l'application Master Recharge
